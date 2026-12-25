@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Cinematic.BLL/Cinematic.BLL.csproj" />
+  <Project Path="Cinematic.DAL/Cinematic.DAL.csproj" />
+  <Project Path="Cinematic.UI/Cinematic.UI.csproj" />
+</Solution>
